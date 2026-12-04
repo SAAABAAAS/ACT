@@ -132,6 +132,12 @@ Nuestros potenciales clientes y beneficiarios incluyen:
 
 Estas áreas se complementan para ofrecer una propuesta integral que combina eficiencia empresarial, formación profesional y responsabilidad social.
 
+## 🖥️ Plataforma digital (demo)
+
+Prototipo funcional de la plataforma de ACT: documentos de seguridad y salud según el tamaño de cada empresa, planta virtual con recorrido en 3D, bolsa de empleo inclusiva y solicitud de capacitaciones con realidad virtual.
+
+👉 **[Ver la demo y cómo probarla](plataforma-demo/)**
+
 ## 🌱 Nuestro Compromiso
 
 Creemos que el éxito empresarial y la responsabilidad social pueden crecer juntos.

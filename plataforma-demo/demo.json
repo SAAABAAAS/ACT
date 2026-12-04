@@ -1,0 +1,1357 @@
+{
+ "empresas": {
+  "textiles-andinos": {
+   "nombre": "Textiles Andinos S.A.",
+   "ruc": "",
+   "actividad": "Confección de prendas de vestir",
+   "ciudad": "Quito",
+   "trabajadores": 62,
+   "riesgo": "medio",
+   "pcd": 1,
+   "sustitutos": 1
+  },
+  "cafe-mitad": {
+   "nombre": "Café Mitad del Mundo Cía. Ltda.",
+   "ruc": "",
+   "actividad": "Cafetería y panadería",
+   "ciudad": "Quito",
+   "trabajadores": 8,
+   "riesgo": "bajo",
+   "pcd": 0,
+   "sustitutos": 0
+  },
+  "logistica-pacifico": {
+   "nombre": "Logística del Pacífico S.A.",
+   "ruc": "",
+   "actividad": "Almacenamiento y distribución de mercadería",
+   "ciudad": "Guayaquil",
+   "trabajadores": 140,
+   "riesgo": "alto",
+   "pcd": 3,
+   "sustitutos": 1
+  }
+ },
+ "obligaciones": {
+  "textiles-andinos": {
+   "items": {
+    "resp": {
+     "estado": "registrado",
+     "fecha": "2026-02-10"
+    },
+    "reglamento": {
+     "estado": "registrado",
+     "fecha": "2025-03-15"
+    },
+    "paritario": {
+     "estado": "registrado",
+     "fecha": "2024-12-20"
+    },
+    "drogas": {
+     "estado": "registrado",
+     "fecha": "2025-10-01"
+    },
+    "psico": {
+     "estado": "proceso",
+     "fecha": ""
+    },
+    "capac": {
+     "estado": "pendiente",
+     "fecha": ""
+    },
+    "amenazas": {
+     "estado": "registrado",
+     "fecha": "2026-01-20"
+    },
+    "vigilancia": {
+     "estado": "registrado",
+     "fecha": "2026-04-05"
+    },
+    "lactancia": {
+     "estado": "noaplica",
+     "fecha": ""
+    }
+   }
+  },
+  "cafe-mitad": {
+   "items": {
+    "resp": {
+     "estado": "registrado",
+     "fecha": "2026-03-01"
+    },
+    "paritario": {
+     "estado": "registrado",
+     "fecha": "2026-03-01"
+    },
+    "plan": {
+     "estado": "proceso",
+     "fecha": ""
+    },
+    "vigilancia": {
+     "estado": "pendiente",
+     "fecha": ""
+    },
+    "lactancia": {
+     "estado": "noaplica",
+     "fecha": ""
+    }
+   }
+  },
+  "logistica-pacifico": {
+   "items": {
+    "resp": {
+     "estado": "registrado",
+     "fecha": "2026-06-10"
+    },
+    "reglamento": {
+     "estado": "registrado",
+     "fecha": "2025-08-01"
+    },
+    "paritario": {
+     "estado": "registrado",
+     "fecha": "2025-01-15"
+    },
+    "drogas": {
+     "estado": "registrado",
+     "fecha": "2026-02-01"
+    },
+    "psico": {
+     "estado": "registrado",
+     "fecha": "2026-02-01"
+    },
+    "capac": {
+     "estado": "registrado",
+     "fecha": "2026-01-10"
+    },
+    "amenazas": {
+     "estado": "pendiente",
+     "fecha": ""
+    },
+    "vigilancia": {
+     "estado": "registrado",
+     "fecha": "2025-11-01"
+    },
+    "lactancia": {
+     "estado": "registrado",
+     "fecha": "2026-05-02"
+    }
+   }
+  }
+ },
+ "riesgos": {
+  "textiles-andinos": {
+   "filas": [
+    {
+     "id": "r1",
+     "area": "Corte",
+     "zona": "z1",
+     "actividad": "Operación de cortadora vertical",
+     "peligro": "Cuchilla en movimiento",
+     "tipo": "Mecánico",
+     "p": "M",
+     "c": "ED",
+     "control": "Guarda de protección regulable y guante anticorte; capacitación en operación segura",
+     "resp": "Jefe de producción",
+     "plazo": "2026-12-15"
+    },
+    {
+     "id": "r2",
+     "area": "Costura",
+     "zona": "z2",
+     "actividad": "Costura en máquina recta durante la jornada",
+     "peligro": "Movimientos repetitivos de miembros superiores",
+     "tipo": "Ergonómico",
+     "p": "A",
+     "c": "D",
+     "control": "Pausas activas cada 2 horas, rotación de tareas y sillas regulables",
+     "resp": "Técnico de SST",
+     "plazo": "2026-12-31"
+    },
+    {
+     "id": "r3",
+     "area": "Costura",
+     "zona": "z2",
+     "actividad": "Trabajo junto a máquinas de coser",
+     "peligro": "Ruido",
+     "tipo": "Físico",
+     "p": "M",
+     "c": "D",
+     "control": "Medición de ruido y protectores auditivos según resultado",
+     "resp": "Técnico de SST",
+     "plazo": "2027-01-31"
+    },
+    {
+     "id": "r4",
+     "area": "Planchado y acabados",
+     "zona": "z3",
+     "actividad": "Planchado industrial",
+     "peligro": "Contacto con superficies calientes",
+     "tipo": "Físico",
+     "p": "M",
+     "c": "D",
+     "control": "Soportes aislantes y guantes térmicos",
+     "resp": "Supervisora de acabados",
+     "plazo": "2026-12-20"
+    },
+    {
+     "id": "r5",
+     "area": "Planchado y acabados",
+     "zona": "z3",
+     "actividad": "Limpieza de manchas con solventes",
+     "peligro": "Inhalación de vapores orgánicos",
+     "tipo": "Químico",
+     "p": "M",
+     "c": "D",
+     "control": "Ventilación localizada, hojas de seguridad visibles y mascarilla con filtro para vapores",
+     "resp": "Supervisora de acabados",
+     "plazo": "2027-01-15"
+    },
+    {
+     "id": "r6",
+     "area": "Bodega de tela",
+     "zona": "z4",
+     "actividad": "Almacenamiento en estanterías",
+     "peligro": "Caída de rollos desde altura",
+     "tipo": "Mecánico",
+     "p": "B",
+     "c": "D",
+     "control": "Anclaje de estanterías y carga pesada en niveles bajos",
+     "resp": "Jefe de bodega",
+     "plazo": ""
+    },
+    {
+     "id": "r7",
+     "area": "Bodega de tela",
+     "zona": "z4",
+     "actividad": "Almacenamiento de material combustible",
+     "peligro": "Incendio",
+     "tipo": "Accidentes mayores",
+     "p": "B",
+     "c": "ED",
+     "control": "Orden y limpieza, extintores revisados y prohibición de fumar",
+     "resp": "Jefe de bodega",
+     "plazo": ""
+    },
+    {
+     "id": "r8",
+     "area": "Administración",
+     "zona": "z5",
+     "actividad": "Seguimiento de metas de producción",
+     "peligro": "Presión de tiempos y carga mental",
+     "tipo": "Psicosocial",
+     "p": "M",
+     "c": "D",
+     "control": "Planificación de metas con el equipo y evaluación de riesgo psicosocial",
+     "resp": "Talento humano",
+     "plazo": "2027-02-28"
+    }
+   ]
+  },
+  "logistica-pacifico": {
+   "filas": [
+    {
+     "id": "r1",
+     "area": "Patio de carga",
+     "zona": "",
+     "actividad": "Circulación de montacargas",
+     "peligro": "Atropello o golpe por vehículo",
+     "tipo": "Mecánico",
+     "p": "M",
+     "c": "ED",
+     "control": "Separación de vías peatonales, alarma de retroceso y espejos convexos",
+     "resp": "Jefe de operaciones",
+     "plazo": "2026-12-10"
+    },
+    {
+     "id": "r2",
+     "area": "Bodega",
+     "zona": "",
+     "actividad": "Levantamiento manual de cajas",
+     "peligro": "Sobreesfuerzo por manipulación de cargas",
+     "tipo": "Ergonómico",
+     "p": "A",
+     "c": "D",
+     "control": "Ayudas mecánicas, límite de peso por persona y capacitación",
+     "resp": "Técnico de SST",
+     "plazo": "2027-01-20"
+    },
+    {
+     "id": "r3",
+     "area": "Bodega",
+     "zona": "",
+     "actividad": "Turno nocturno",
+     "peligro": "Fatiga y alteración del sueño",
+     "tipo": "Psicosocial",
+     "p": "M",
+     "c": "D",
+     "control": "Rotación planificada y pausas",
+     "resp": "Talento humano",
+     "plazo": "2027-03-01"
+    }
+   ]
+  }
+ },
+ "planos": {
+  "textiles-andinos": {
+   "ancho": 44,
+   "alto": 28,
+   "umbral": {
+    "extintor": 10,
+    "salida": 20
+   },
+   "actualizado": "2026-11-20",
+   "zonas": [
+    {
+     "id": "z1",
+     "n": "Corte",
+     "x": 0,
+     "y": 0,
+     "w": 12,
+     "h": 10
+    },
+    {
+     "id": "z2",
+     "n": "Costura",
+     "x": 12,
+     "y": 0,
+     "w": 18,
+     "h": 14
+    },
+    {
+     "id": "z3",
+     "n": "Planchado y acabados",
+     "x": 30,
+     "y": 0,
+     "w": 10,
+     "h": 10
+    },
+    {
+     "id": "z4",
+     "n": "Bodega de tela",
+     "x": 0,
+     "y": 10,
+     "w": 12,
+     "h": 14
+    },
+    {
+     "id": "z5",
+     "n": "Administración",
+     "x": 30,
+     "y": 10,
+     "w": 10,
+     "h": 8
+    },
+    {
+     "id": "z6",
+     "n": "Baños y vestidores",
+     "x": 30,
+     "y": 18,
+     "w": 10,
+     "h": 6
+    },
+    {
+     "id": "z7",
+     "n": "Despacho",
+     "x": 12,
+     "y": 14,
+     "w": 18,
+     "h": 10
+    }
+   ],
+   "elementos": [
+    {
+     "id": "e1",
+     "t": "salida",
+     "n": "S-1",
+     "x": 21,
+     "y": 24
+    },
+    {
+     "id": "e2",
+     "t": "salida",
+     "n": "S-2",
+     "x": 0,
+     "y": 5
+    },
+    {
+     "id": "e3",
+     "t": "salida",
+     "n": "S-3",
+     "x": 40,
+     "y": 14
+    },
+    {
+     "id": "e4",
+     "t": "extintor",
+     "n": "E-1",
+     "x": 11,
+     "y": 9
+    },
+    {
+     "id": "e5",
+     "t": "extintor",
+     "n": "E-2",
+     "x": 21,
+     "y": 13
+    },
+    {
+     "id": "e6",
+     "t": "extintor",
+     "n": "E-3",
+     "x": 13,
+     "y": 23
+    },
+    {
+     "id": "e7",
+     "t": "extintor",
+     "n": "E-4",
+     "x": 1,
+     "y": 23
+    },
+    {
+     "id": "e8",
+     "t": "extintor",
+     "n": "E-5",
+     "x": 39,
+     "y": 1
+    },
+    {
+     "id": "e9",
+     "t": "botiquin",
+     "n": "B-1",
+     "x": 38,
+     "y": 11.5
+    },
+    {
+     "id": "e10",
+     "t": "alarma",
+     "n": "A-1",
+     "x": 22,
+     "y": 1
+    },
+    {
+     "id": "e11",
+     "t": "alarma",
+     "n": "A-2",
+     "x": 29,
+     "y": 23
+    },
+    {
+     "id": "e12",
+     "t": "lampara",
+     "n": "L-1",
+     "x": 21,
+     "y": 23
+    },
+    {
+     "id": "e13",
+     "t": "lampara",
+     "n": "L-2",
+     "x": 1,
+     "y": 3
+    },
+    {
+     "id": "e14",
+     "t": "tablero",
+     "n": "TE-1",
+     "x": 29,
+     "y": 13
+    },
+    {
+     "id": "e15",
+     "t": "maquina",
+     "n": "Cortadora",
+     "x": 6,
+     "y": 5
+    },
+    {
+     "id": "e16",
+     "t": "maquina",
+     "n": "Plancha industrial",
+     "x": 35,
+     "y": 5
+    },
+    {
+     "id": "e17",
+     "t": "puesto",
+     "n": "P-1",
+     "x": 15,
+     "y": 3
+    },
+    {
+     "id": "e18",
+     "t": "puesto",
+     "n": "P-2",
+     "x": 19,
+     "y": 7
+    },
+    {
+     "id": "e19",
+     "t": "puesto",
+     "n": "P-3",
+     "x": 25,
+     "y": 10
+    },
+    {
+     "id": "e20",
+     "t": "puesto",
+     "n": "P-4",
+     "x": 28,
+     "y": 3
+    },
+    {
+     "id": "e21",
+     "t": "puesto",
+     "n": "P-5",
+     "x": 4,
+     "y": 8
+    },
+    {
+     "id": "e22",
+     "t": "puesto",
+     "n": "P-6",
+     "x": 6,
+     "y": 20
+    },
+    {
+     "id": "e23",
+     "t": "puesto",
+     "n": "P-7",
+     "x": 35,
+     "y": 14
+    },
+    {
+     "id": "e24",
+     "t": "rampa",
+     "n": "R-1",
+     "x": 24,
+     "y": 25
+    },
+    {
+     "id": "e25",
+     "t": "bano",
+     "n": "BA-1",
+     "x": 36,
+     "y": 21
+    },
+    {
+     "id": "e26",
+     "t": "punto",
+     "n": "PE-1",
+     "x": 42,
+     "y": 26
+    }
+   ]
+  },
+  "cafe-mitad": {
+   "ancho": 15,
+   "alto": 12,
+   "umbral": {
+    "extintor": 10,
+    "salida": 20
+   },
+   "actualizado": "2026-10-02",
+   "zonas": [
+    {
+     "id": "z1",
+     "n": "Salón",
+     "x": 0,
+     "y": 0,
+     "w": 9,
+     "h": 9
+    },
+    {
+     "id": "z2",
+     "n": "Cocina",
+     "x": 9,
+     "y": 0,
+     "w": 4,
+     "h": 5
+    },
+    {
+     "id": "z3",
+     "n": "Bodega",
+     "x": 9,
+     "y": 5,
+     "w": 4,
+     "h": 4
+    }
+   ],
+   "elementos": [
+    {
+     "id": "e1",
+     "t": "salida",
+     "n": "S-1",
+     "x": 4.5,
+     "y": 9
+    },
+    {
+     "id": "e2",
+     "t": "extintor",
+     "n": "E-1",
+     "x": 8.5,
+     "y": 0.5
+    },
+    {
+     "id": "e3",
+     "t": "extintor",
+     "n": "E-2",
+     "x": 12.5,
+     "y": 4.5
+    },
+    {
+     "id": "e4",
+     "t": "botiquin",
+     "n": "B-1",
+     "x": 9.5,
+     "y": 4.5
+    },
+    {
+     "id": "e5",
+     "t": "puesto",
+     "n": "Caja",
+     "x": 2,
+     "y": 2
+    },
+    {
+     "id": "e6",
+     "t": "puesto",
+     "n": "Cocina",
+     "x": 11,
+     "y": 2
+    },
+    {
+     "id": "e7",
+     "t": "lampara",
+     "n": "L-1",
+     "x": 4.5,
+     "y": 8.5
+    },
+    {
+     "id": "e8",
+     "t": "punto",
+     "n": "PE-1",
+     "x": 13.5,
+     "y": 11
+    }
+   ]
+  }
+ },
+ "versiones": {
+  "v-textiles-1": {
+   "eid": "textiles-andinos",
+   "fecha": "2026-09-15T15:30:00.000Z",
+   "nota": "Levantamiento inicial con fotos del recorrido",
+   "autor": "act",
+   "zonas": [
+    {
+     "id": "z1",
+     "n": "Corte",
+     "x": 0,
+     "y": 0,
+     "w": 12,
+     "h": 10
+    },
+    {
+     "id": "z2",
+     "n": "Costura",
+     "x": 12,
+     "y": 0,
+     "w": 18,
+     "h": 14
+    },
+    {
+     "id": "z3",
+     "n": "Planchado y acabados",
+     "x": 30,
+     "y": 0,
+     "w": 10,
+     "h": 10
+    },
+    {
+     "id": "z4",
+     "n": "Bodega de tela",
+     "x": 0,
+     "y": 10,
+     "w": 12,
+     "h": 14
+    },
+    {
+     "id": "z5",
+     "n": "Administración",
+     "x": 30,
+     "y": 10,
+     "w": 10,
+     "h": 8
+    },
+    {
+     "id": "z6",
+     "n": "Baños y vestidores",
+     "x": 30,
+     "y": 18,
+     "w": 10,
+     "h": 6
+    },
+    {
+     "id": "z7",
+     "n": "Despacho",
+     "x": 12,
+     "y": 14,
+     "w": 18,
+     "h": 10
+    }
+   ],
+   "elementos": [
+    {
+     "id": "e1",
+     "t": "salida",
+     "n": "S-1",
+     "x": 21,
+     "y": 24
+    },
+    {
+     "id": "e2",
+     "t": "salida",
+     "n": "S-2",
+     "x": 0,
+     "y": 5
+    },
+    {
+     "id": "e3",
+     "t": "salida",
+     "n": "S-3",
+     "x": 40,
+     "y": 14
+    },
+    {
+     "id": "e4",
+     "t": "extintor",
+     "n": "E-1",
+     "x": 11,
+     "y": 9
+    },
+    {
+     "id": "e5",
+     "t": "extintor",
+     "n": "E-2",
+     "x": 18,
+     "y": 13
+    },
+    {
+     "id": "e6",
+     "t": "extintor",
+     "n": "E-3",
+     "x": 13,
+     "y": 23
+    },
+    {
+     "id": "e7",
+     "t": "extintor",
+     "n": "E-4",
+     "x": 1,
+     "y": 23
+    },
+    {
+     "id": "e9",
+     "t": "botiquin",
+     "n": "B-1",
+     "x": 38,
+     "y": 11.5
+    },
+    {
+     "id": "e10",
+     "t": "alarma",
+     "n": "A-1",
+     "x": 22,
+     "y": 1
+    },
+    {
+     "id": "e12",
+     "t": "lampara",
+     "n": "L-1",
+     "x": 21,
+     "y": 23
+    },
+    {
+     "id": "e13",
+     "t": "lampara",
+     "n": "L-2",
+     "x": 1,
+     "y": 3
+    },
+    {
+     "id": "e14",
+     "t": "tablero",
+     "n": "TE-1",
+     "x": 29,
+     "y": 13
+    },
+    {
+     "id": "e15",
+     "t": "maquina",
+     "n": "Cortadora",
+     "x": 6,
+     "y": 5
+    },
+    {
+     "id": "e16",
+     "t": "maquina",
+     "n": "Plancha industrial",
+     "x": 35,
+     "y": 5
+    },
+    {
+     "id": "e17",
+     "t": "puesto",
+     "n": "P-1",
+     "x": 15,
+     "y": 3
+    },
+    {
+     "id": "e18",
+     "t": "puesto",
+     "n": "P-2",
+     "x": 19,
+     "y": 7
+    },
+    {
+     "id": "e19",
+     "t": "puesto",
+     "n": "P-3",
+     "x": 25,
+     "y": 10
+    },
+    {
+     "id": "e20",
+     "t": "puesto",
+     "n": "P-4",
+     "x": 28,
+     "y": 3
+    },
+    {
+     "id": "e21",
+     "t": "puesto",
+     "n": "P-5",
+     "x": 4,
+     "y": 8
+    },
+    {
+     "id": "e22",
+     "t": "puesto",
+     "n": "P-6",
+     "x": 6,
+     "y": 20
+    },
+    {
+     "id": "e23",
+     "t": "puesto",
+     "n": "P-7",
+     "x": 35,
+     "y": 14
+    },
+    {
+     "id": "e26",
+     "t": "punto",
+     "n": "PE-1",
+     "x": 42,
+     "y": 26
+    }
+   ]
+  }
+ },
+ "candidatos": {
+  "demo-ana": {
+   "nombre": "Ana Lucía Pérez",
+   "ciudad": "Quito",
+   "titular": "Asistente contable",
+   "experiencia": "4 años como auxiliar contable en una distribuidora: cartera, facturación electrónica y conciliaciones.",
+   "educacion": "Tecnología en Contabilidad y Auditoría",
+   "habilidades": [
+    "Excel avanzado",
+    "Facturación electrónica",
+    "Conciliaciones bancarias"
+   ],
+   "modalidad": [
+    "Presencial",
+    "Híbrido"
+   ],
+   "disponibilidad": "Inmediata",
+   "capacidades": {
+    "movilidad": "apoyo",
+    "pie": "no",
+    "cargas": "no",
+    "fina": "ok",
+    "vision": "ok",
+    "audicion": "ok",
+    "oral": "ok",
+    "lectura": "ok",
+    "publico": "ok",
+    "presion": "ok"
+   },
+   "ajustes": [
+    "Accesibilidad física (rampa o ascensor)",
+    "Baño accesible"
+   ],
+   "tipos": [
+    "Física"
+   ],
+   "mostrarTipo": true,
+   "detalle": "Uso silla de ruedas.",
+   "visibilidad": "empresas",
+   "consentimiento": {
+    "fecha": "2026-11-02",
+    "version": "1"
+   },
+   "actualizado": "2026-11-02"
+  },
+  "demo-carlos": {
+   "nombre": "Carlos Andrade",
+   "ciudad": "Guayaquil",
+   "titular": "Operario de bodega y empaque",
+   "experiencia": "3 años en bodega de una cadena de supermercados: recepción, empaque, etiquetado e inventarios.",
+   "educacion": "Bachillerato técnico",
+   "habilidades": [
+    "Control de inventarios",
+    "Empaque y etiquetado",
+    "Orden y limpieza 5S"
+   ],
+   "modalidad": [
+    "Presencial"
+   ],
+   "disponibilidad": "15 días",
+   "capacidades": {
+    "movilidad": "ok",
+    "pie": "ok",
+    "cargas": "ok",
+    "fina": "ok",
+    "vision": "ok",
+    "audicion": "no",
+    "oral": "apoyo",
+    "lectura": "ok",
+    "publico": "apoyo",
+    "presion": "ok"
+   },
+   "ajustes": [
+    "Intérprete de Lengua de Señas Ecuatoriana",
+    "Alarmas con señal luminosa",
+    "Instrucciones escritas o con pictogramas"
+   ],
+   "tipos": [
+    "Auditiva"
+   ],
+   "mostrarTipo": true,
+   "detalle": "Persona sorda; me comunico en Lengua de Señas Ecuatoriana y por escrito.",
+   "visibilidad": "empresas",
+   "consentimiento": {
+    "fecha": "2026-10-20",
+    "version": "1"
+   },
+   "actualizado": "2026-10-20"
+  },
+  "demo-maria": {
+   "nombre": "María José Toapanta",
+   "ciudad": "Ambato",
+   "titular": "Diseñadora gráfica",
+   "experiencia": "5 años en diseño editorial y piezas digitales para marcas locales.",
+   "educacion": "Licenciatura en Diseño Gráfico",
+   "habilidades": [
+    "Diseño editorial",
+    "Accesibilidad digital",
+    "Figma"
+   ],
+   "modalidad": [
+    "Remoto",
+    "Híbrido"
+   ],
+   "disponibilidad": "30 días",
+   "capacidades": {
+    "movilidad": "ok",
+    "pie": "ok",
+    "cargas": "ok",
+    "fina": "ok",
+    "vision": "apoyo",
+    "audicion": "ok",
+    "oral": "ok",
+    "lectura": "apoyo",
+    "publico": "ok",
+    "presion": "ok"
+   },
+   "ajustes": [
+    "Lector de pantalla o magnificador",
+    "Teletrabajo"
+   ],
+   "tipos": [
+    "Visual"
+   ],
+   "mostrarTipo": true,
+   "detalle": "Baja visión; trabajo con magnificador y alto contraste.",
+   "visibilidad": "empresas",
+   "consentimiento": {
+    "fecha": "2026-11-10",
+    "version": "1"
+   },
+   "actualizado": "2026-11-10"
+  },
+  "demo-jorge": {
+   "nombre": "Jorge Vélez",
+   "ciudad": "Guayaquil",
+   "titular": "Auxiliar de despacho",
+   "experiencia": "2 años clasificando pedidos en un centro de distribución, con acompañamiento de un preparador laboral.",
+   "educacion": "Bachillerato",
+   "habilidades": [
+    "Clasificación de pedidos",
+    "Puntualidad",
+    "Trabajo en equipo"
+   ],
+   "modalidad": [
+    "Presencial"
+   ],
+   "disponibilidad": "Inmediata",
+   "capacidades": {
+    "movilidad": "ok",
+    "pie": "ok",
+    "cargas": "ok",
+    "fina": "ok",
+    "vision": "ok",
+    "audicion": "ok",
+    "oral": "ok",
+    "lectura": "apoyo",
+    "publico": "apoyo",
+    "presion": "apoyo"
+   },
+   "ajustes": [
+    "Empleo con apoyo (acompañamiento)",
+    "Instrucciones escritas o con pictogramas"
+   ],
+   "tipos": [
+    "Intelectual"
+   ],
+   "mostrarTipo": false,
+   "detalle": "",
+   "visibilidad": "anonimo",
+   "consentimiento": {
+    "fecha": "2026-11-05",
+    "version": "1"
+   },
+   "actualizado": "2026-11-05"
+  },
+  "demo-sofia": {
+   "nombre": "Sofía Cedeño",
+   "ciudad": "Guayaquil",
+   "titular": "Agente de servicio al cliente",
+   "experiencia": "3 años en atención por chat, correo y teléfono para una empresa de telecomunicaciones.",
+   "educacion": "Tecnología en Administración",
+   "habilidades": [
+    "Atención al cliente",
+    "Manejo de CRM",
+    "Inglés intermedio"
+   ],
+   "modalidad": [
+    "Presencial",
+    "Híbrido",
+    "Remoto"
+   ],
+   "disponibilidad": "Inmediata",
+   "capacidades": {
+    "movilidad": "apoyo",
+    "pie": "apoyo",
+    "cargas": "no",
+    "fina": "ok",
+    "vision": "ok",
+    "audicion": "ok",
+    "oral": "ok",
+    "lectura": "ok",
+    "publico": "ok",
+    "presion": "ok"
+   },
+   "ajustes": [
+    "Mobiliario ergonómico adaptado",
+    "Horario flexible"
+   ],
+   "tipos": [
+    "Física"
+   ],
+   "mostrarTipo": true,
+   "detalle": "Uso prótesis de miembro inferior.",
+   "visibilidad": "empresas",
+   "consentimiento": {
+    "fecha": "2026-09-28",
+    "version": "1"
+   },
+   "actualizado": "2026-09-28"
+  },
+  "demo-luis": {
+   "nombre": "Luis Fernando Guamán",
+   "ciudad": "Quito",
+   "titular": "Técnico de soporte informático",
+   "experiencia": "Soporte técnico a usuarios y mantenimiento de equipos en una institución educativa.",
+   "educacion": "Tecnología en Sistemas",
+   "habilidades": [
+    "Soporte técnico",
+    "Redes básicas",
+    "Windows y Linux"
+   ],
+   "modalidad": [
+    "Presencial",
+    "Híbrido"
+   ],
+   "disponibilidad": "15 días",
+   "capacidades": {
+    "movilidad": "ok",
+    "pie": "ok",
+    "cargas": "ok",
+    "fina": "ok",
+    "vision": "ok",
+    "audicion": "ok",
+    "oral": "ok",
+    "lectura": "ok",
+    "publico": "apoyo",
+    "presion": "apoyo"
+   },
+   "ajustes": [
+    "Horario flexible",
+    "Pausas activas adicionales"
+   ],
+   "tipos": [
+    "Psicosocial"
+   ],
+   "mostrarTipo": false,
+   "detalle": "",
+   "visibilidad": "empresas",
+   "consentimiento": {
+    "fecha": "2026-11-12",
+    "version": "1"
+   },
+   "actualizado": "2026-11-12"
+  }
+ },
+ "vacantes": {
+  "v-1": {
+   "eid": "textiles-andinos",
+   "titulo": "Auxiliar contable",
+   "ciudad": "Quito",
+   "modalidad": [
+    "Presencial"
+   ],
+   "descripcion": "Registro de compras y ventas, facturación electrónica y apoyo en conciliaciones.",
+   "salario": "A convenir",
+   "estado": "abierta",
+   "fecha": "2026-11-08",
+   "demandas": {
+    "movilidad": "ocasional",
+    "pie": "no",
+    "cargas": "no",
+    "fina": "frecuente",
+    "vision": "frecuente",
+    "audicion": "ocasional",
+    "oral": "ocasional",
+    "lectura": "frecuente",
+    "publico": "no",
+    "presion": "ocasional"
+   },
+   "adapta": [
+    "movilidad",
+    "audicion"
+   ],
+   "accesibilidad": [
+    "Accesibilidad física (rampa o ascensor)",
+    "Baño accesible",
+    "Horario flexible"
+   ]
+  },
+  "v-2": {
+   "eid": "logistica-pacifico",
+   "titulo": "Operario de bodega",
+   "ciudad": "Guayaquil",
+   "modalidad": [
+    "Presencial"
+   ],
+   "descripcion": "Recepción, almacenamiento y preparación de pedidos en bodega.",
+   "salario": "A convenir",
+   "estado": "abierta",
+   "fecha": "2026-11-15",
+   "demandas": {
+    "movilidad": "frecuente",
+    "pie": "frecuente",
+    "cargas": "frecuente",
+    "fina": "ocasional",
+    "vision": "frecuente",
+    "audicion": "ocasional",
+    "oral": "ocasional",
+    "lectura": "ocasional",
+    "publico": "no",
+    "presion": "ocasional"
+   },
+   "adapta": [
+    "audicion",
+    "oral",
+    "lectura"
+   ],
+   "accesibilidad": [
+    "Alarmas con señal luminosa",
+    "Instrucciones escritas o con pictogramas",
+    "Empleo con apoyo (acompañamiento)"
+   ]
+  },
+  "v-3": {
+   "eid": "cafe-mitad",
+   "titulo": "Atención en caja",
+   "ciudad": "Quito",
+   "modalidad": [
+    "Presencial"
+   ],
+   "descripcion": "Cobro, atención a clientes y apoyo en mostrador.",
+   "salario": "A convenir",
+   "estado": "abierta",
+   "fecha": "2026-11-20",
+   "demandas": {
+    "movilidad": "ocasional",
+    "pie": "frecuente",
+    "cargas": "no",
+    "fina": "ocasional",
+    "vision": "ocasional",
+    "audicion": "frecuente",
+    "oral": "frecuente",
+    "lectura": "ocasional",
+    "publico": "frecuente",
+    "presion": "frecuente"
+   },
+   "adapta": [
+    "pie"
+   ],
+   "accesibilidad": [
+    "Mobiliario ergonómico adaptado"
+   ]
+  },
+  "v-4": {
+   "eid": "textiles-andinos",
+   "titulo": "Diseñador/a de patrones digitales",
+   "ciudad": "Quito",
+   "modalidad": [
+    "Remoto",
+    "Híbrido"
+   ],
+   "descripcion": "Digitalización y escalado de patrones para nuevas colecciones.",
+   "salario": "A convenir",
+   "estado": "abierta",
+   "fecha": "2026-11-18",
+   "demandas": {
+    "movilidad": "no",
+    "pie": "no",
+    "cargas": "no",
+    "fina": "frecuente",
+    "vision": "frecuente",
+    "audicion": "no",
+    "oral": "ocasional",
+    "lectura": "ocasional",
+    "publico": "no",
+    "presion": "ocasional"
+   },
+   "adapta": [
+    "vision"
+   ],
+   "accesibilidad": [
+    "Lector de pantalla o magnificador",
+    "Teletrabajo",
+    "Horario flexible"
+   ]
+  }
+ },
+ "postulaciones": {
+  "p-1": {
+   "vac": "v-1",
+   "cand": "demo-ana",
+   "eid": "textiles-andinos",
+   "tipo": "postulacion",
+   "estado": "entrevista",
+   "msg": "Me interesa el puesto; tengo experiencia con facturación electrónica.",
+   "fecha": "2026-11-18",
+   "revelado": true
+  },
+  "p-2": {
+   "vac": "v-2",
+   "cand": "demo-carlos",
+   "eid": "logistica-pacifico",
+   "tipo": "invitacion",
+   "estado": "nueva",
+   "msg": "Tu perfil encaja con nuestra bodega; contamos con alarmas luminosas.",
+   "fecha": "2026-11-21",
+   "revelado": false
+  }
+ },
+ "solicitudes": {
+  "s-1": {
+   "eid": "textiles-andinos",
+   "empresa": "Textiles Andinos S.A.",
+   "modulos": [
+    "extintores",
+    "evacuacion"
+   ],
+   "participantes": 24,
+   "fecha": "2026-12-10",
+   "franja": "Mañana",
+   "sede": "Planta norte, Quito",
+   "espacio": 40,
+   "acc": [
+    "Modo sentado"
+   ],
+   "accTxt": "Una participante usa silla de ruedas.",
+   "contacto": "Paola Ruiz",
+   "cargo": "Talento humano",
+   "correo": "talento@ejemplo.ec",
+   "telefono": "",
+   "estado": "agendada",
+   "agendada": "2026-12-10",
+   "notas": "Llevar 4 visores y extintor de práctica.",
+   "creado": "2026-11-12"
+  },
+  "s-2": {
+   "eid": "logistica-pacifico",
+   "empresa": "Logística del Pacífico S.A.",
+   "modulos": [
+    "altura",
+    "cargas",
+    "inclusion"
+   ],
+   "participantes": 40,
+   "fecha": "2027-01-15",
+   "franja": "Tarde",
+   "sede": "Centro de distribución, vía a Daule",
+   "espacio": 60,
+   "acc": [
+    "Intérprete de Lengua de Señas Ecuatoriana"
+   ],
+   "accTxt": "",
+   "contacto": "Diego Mora",
+   "cargo": "Jefe de SST",
+   "correo": "sst@ejemplo.ec",
+   "telefono": "",
+   "estado": "recibida",
+   "agendada": "",
+   "notas": "",
+   "creado": "2026-11-22"
+  }
+ },
+ "config": {
+  "act": {
+   "visores": 4
+  }
+ },
+ "tareas": {
+  "t-1": {
+   "eid": "textiles-andinos",
+   "t": "Revisar la carga de los extintores",
+   "fecha": "2026-12-15",
+   "resp": "Jefe de mantenimiento",
+   "hecha": false,
+   "creada": "2026-11-20"
+  },
+  "t-2": {
+   "eid": "textiles-andinos",
+   "t": "Simulacro de evacuación con todo el personal",
+   "fecha": "2027-01-20",
+   "resp": "Paola Ruiz",
+   "hecha": false,
+   "creada": "2026-11-20"
+  }
+ }
+}
